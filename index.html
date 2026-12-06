@@ -1,28 +1,294 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ur" dir="rtl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#081b36"><meta name="description" content="دیوانِ سخن — احمد شاہد، اردو شاعری اور آواز میں کلام">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#081b36">
 <title>دیوانِ سخن — احمد شاہد</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<meta name="description" content="دیوانِ سخن — احمد شاہد، اردو شاعری اور آواز میں کلام">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23081b36'/><text x='50' y='70' font-size='62' text-anchor='middle' fill='%23c9a45c'>✒</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#081b36;--blue:#123b70;--gold:#d9ad55;--cream:#fffaf0;--ink:#15243a;--muted:#64748b}*{box-sizing:border-box}body{margin:0;background:#f4f7fc;color:var(--ink);font-family:'Noto Nastaliq Urdu',serif}.top{background:linear-gradient(135deg,#06152b,#123b70);color:white;padding:18px 16px 28px}.wrap{max-width:960px;margin:auto}.brand{display:flex;align-items:center;justify-content:center;gap:12px;text-align:center}.brand img{width:82px;height:82px;object-fit:contain;filter:drop-shadow(0 5px 9px #0008)}.brand h1{font-size:clamp(25px,5vw,40px);margin:0;color:#fff4d7}.brand p{margin:0;color:#e4c57f;font-size:14px}.hero{text-align:center;margin:14px auto 0}.hero h2{font-size:21px;margin:8px 0;color:#fff}.hero p{margin:0;color:#dbe7f8;font-size:14px}.search-area{margin:-18px 14px 0;position:relative}.search{width:100%;padding:15px 18px;border:1px solid #d9e2ef;border-radius:16px;font:inherit;font-size:15px;box-shadow:0 8px 24px #0c23401a;background:white;outline:none}.chips{display:flex;gap:8px;overflow:auto;padding:14px 2px 5px}.chip{border:1px solid #d4deeb;background:white;border-radius:30px;padding:7px 14px;white-space:nowrap;font:inherit;font-size:13px;color:#18345b}.chip.active{background:var(--navy);color:white;border-color:var(--navy)}main{padding:14px}.section-head{display:flex;justify-content:space-between;align-items:center;margin:12px 0}.section-head h2{font-size:20px;margin:0;color:var(--navy)}.count{font:600 12px Inter,sans-serif;color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:13px}.card{background:white;border:1px solid #e4eaf2;border-radius:17px;padding:16px;box-shadow:0 5px 16px #0d2c5010}.card h3{font-size:19px;margin:0 0 5px;color:#123b70}.tag{font-size:12px;color:#8b6a2f;background:#fff5df;border-radius:20px;padding:3px 10px;display:inline-block}.poem{white-space:pre-line;line-height:2.15;margin:12px 0;color:#293b53;font-size:15px}.audio{width:100%;height:40px;margin-top:5px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.small{border:0;border-radius:10px;padding:8px 12px;background:#edf3fb;color:#123b70;font:inherit;font-size:12px;text-decoration:none}.empty{text-align:center;color:var(--muted);padding:25px;display:none}.admin{margin:20px 0;background:#fff;border:1px solid #dce5f1;border-radius:16px;padding:16px}.admin summary{font-size:17px;color:var(--navy);cursor:pointer}.admin p{font-size:13px;color:var(--muted)}label{display:block;margin:9px 0 4px;font-size:13px}input,textarea,select{width:100%;border:1px solid #cbd7e6;border-radius:10px;padding:10px;font:inherit;font-size:14px;background:white}textarea{min-height:110px}.btn{background:var(--navy);color:white;border:0;border-radius:11px;padding:10px 16px;font:inherit;margin:8px 4px 0 0}.btn.gold{background:#9b712b}.foot{text-align:center;background:var(--navy);color:#e6d4ad;padding:22px 12px;margin-top:25px;font-size:13px}.note{font-size:12px;color:#6b7280;line-height:1.9}@media(min-width:700px){.top{padding:25px}.brand img{width:104px;height:104px}.hero{margin-top:10px}}
-</style></head>
+:root{--ink:#081b36;--ink2:#0f2a4f;--gold:#c9a45c;--gold2:#e6c985;--paper:#f4ead4;--paper2:#e9dcbd;--rose:#8a2f3d;--text:#1d2433;--line:rgba(201,164,92,.35)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:'Noto Naskh Arabic',serif;background:var(--ink);color:var(--paper);min-height:100vh;line-height:1.9;padding-top:env(safe-area-inset-top,0)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+.nq{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif}
+.hidden{display:none!important}
+
+/* ---------- Intro: closed book ---------- */
+#intro{position:fixed;inset:0;z-index:100;background:radial-gradient(circle at 50% 40%,#12335f,#050f20 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;transition:opacity .9s ease,visibility .9s}
+#intro.gone{opacity:0;visibility:hidden}
+.scene{perspective:1400px}
+.book{position:relative;width:min(62vw,250px);aspect-ratio:3/4;transform-style:preserve-3d;transition:transform 1.4s cubic-bezier(.6,.05,.2,1);transform:rotateY(0)}
+.pages{position:absolute;inset:0;background:var(--paper);border-radius:6px 14px 14px 6px;box-shadow:0 30px 60px rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;color:var(--ink);text-align:center;padding:18px}
+.pages b{font-size:1.5rem;line-height:2.2}
+.cover{position:absolute;inset:0;transform-origin:right center;transform-style:preserve-3d;transition:transform 1.5s cubic-bezier(.6,.05,.2,1);border-radius:6px 14px 14px 6px;background:linear-gradient(135deg,#7a1f2e,#4d1019);box-shadow:inset 0 0 0 3px var(--gold),inset 0 0 0 9px #5a1420,inset 0 0 0 11px var(--gold);display:flex;align-items:center;justify-content:center;backface-visibility:hidden}
+.cover svg{width:72%}
+.book.open .cover{transform:rotateY(150deg)}
+.book.open{transform:translateX(-18%)}
+.hint{color:var(--gold2);letter-spacing:0;text-align:center}
+.hint h1{font-size:clamp(1.9rem,8vw,2.8rem);font-weight:600;line-height:1.8}
+.btn{background:linear-gradient(180deg,var(--gold2),var(--gold));color:var(--ink);border:0;border-radius:40px;padding:10px 34px;font-weight:700;font-size:1.1rem;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.btn.ghost{background:transparent;color:var(--gold2);border:1px solid var(--gold)}
+.btn.sm{padding:4px 16px;font-size:.95rem;box-shadow:none}
+.btn.danger{background:#a33;color:#fff}
+
+/* ---------- Header / hero ---------- */
+header.top{position:sticky;top:0;z-index:20;background:rgba(8,27,54,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:8px 16px;padding-top:calc(8px + env(safe-area-inset-top,0));display:flex;align-items:center;gap:12px}
+header.top svg{width:42px;height:42px;flex:none}
+header.top strong{font-size:1.25rem;color:var(--gold2);flex:1;font-family:'Noto Nastaliq Urdu',serif;line-height:2}
+.hero{text-align:center;padding:48px 18px 30px;background:radial-gradient(ellipse at top,#173d70 0,transparent 65%)}
+.hero svg{width:96px;height:96px;margin-bottom:6px}
+.hero h2{font-family:'Noto Nastaliq Urdu',serif;font-size:clamp(2rem,9vw,3.4rem);color:var(--gold2);font-weight:600;line-height:1.9}
+.hero p{max-width:30ch;margin:4px auto 0;font-size:1.15rem;opacity:.9}
+.orn{display:block;margin:14px auto 0;width:180px;height:14px}
+
+/* ---------- Tools ---------- */
+.tools{max-width:900px;margin:0 auto;padding:10px 16px}
+.search{display:flex;align-items:center;gap:8px;background:var(--ink2);border:1px solid var(--line);border-radius:40px;padding:2px 16px}
+.search input{flex:1;background:none;border:0;padding:8px 0;outline:0;min-width:0}
+.search input::placeholder{color:rgba(244,234,212,.5)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0 4px;scrollbar-width:none}
+.chip{flex:none;background:transparent;border:1px solid var(--line);border-radius:30px;padding:0 16px;color:var(--paper)}
+.chip.on{background:var(--gold);color:var(--ink);border-color:var(--gold);font-weight:700}
+.count{opacity:.7;font-size:.95rem;padding:4px 2px}
+
+/* ---------- Poem cards ---------- */
+main{max-width:900px;margin:0 auto;padding:8px 16px 60px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
+.card{background:var(--paper);color:var(--text);border-radius:4px 16px 4px 16px;padding:20px 20px 14px;text-align:right;border:0;border-top:4px solid var(--rose);box-shadow:0 10px 26px rgba(0,0,0,.3);display:flex;flex-direction:column;gap:6px;transition:transform .2s}
+.card:hover{transform:translateY(-3px)}
+.card h3{font-family:'Noto Nastaliq Urdu',serif;font-size:1.25rem;color:var(--rose);line-height:2.2}
+.card .pv{font-family:'Noto Nastaliq Urdu',serif;line-height:2.4;font-size:1rem;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;white-space:pre-line}
+.card .meta{display:flex;justify-content:space-between;font-size:.85rem;color:#6b5d3d;margin-top:4px}
+.empty{text-align:center;padding:50px 10px;opacity:.85}
+
+/* ---------- Reader / dialogs ---------- */
+dialog{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;color:var(--text)}
+dialog::backdrop{background:rgba(3,10,22,.8)}
+.sheet{background:var(--paper);width:min(94vw,640px);max-height:90vh;overflow:auto;border-radius:18px;padding:24px 22px;border:2px solid var(--gold);position:relative;margin:auto}
+.sheet h3{font-family:'Noto Nastaliq Urdu',serif;color:var(--rose);font-size:1.6rem;text-align:center;line-height:2.2}
+.verses{font-family:'Noto Nastaliq Urdu',serif;font-size:1.2rem;line-height:3;text-align:center;white-space:pre-line;margin:10px 0 14px}
+.sheet audio{width:100%;margin:8px 0}
+.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:10px}
+.x{position:absolute;top:8px;left:12px;background:none;border:0;font-size:1.8rem;color:var(--rose)}
+.sheet .btn.ghost{color:var(--rose);border-color:var(--rose)}
+
+/* ---------- Admin ---------- */
+.sheet label{display:block;font-weight:700;margin-top:10px;color:var(--ink)}
+.sheet input,.sheet select,.sheet textarea{width:100%;background:#fff9ea;border:1px solid #bfae83;border-radius:10px;padding:8px 12px;color:var(--text)}
+.sheet textarea{min-height:150px;font-family:'Noto Nastaliq Urdu',serif;line-height:2.4}
+.alist{margin-top:12px;border-top:1px solid #bfae83}
+.arow{display:flex;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid #e0d3b0}
+.arow span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:'Noto Nastaliq Urdu',serif}
+.note{font-size:.9rem;background:#fff3cf;border-radius:10px;padding:8px 12px;margin-top:10px;color:#5b4a14}
+footer{text-align:center;padding:30px 16px calc(30px + env(safe-area-inset-bottom,0));border-top:1px solid var(--line);color:var(--gold2)}
+footer svg{width:34px;height:34px;display:block;margin:0 auto 4px}
+footer button{background:none;border:0;color:rgba(244,234,212,.5);font-size:.85rem;margin-top:6px}
+#toast{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom,0));left:50%;transform:translateX(-50%);background:var(--gold);color:var(--ink);padding:6px 20px;border-radius:30px;z-index:300;font-weight:700;opacity:0;transition:opacity .3s;pointer-events:none}
+#toast.show{opacity:1}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
 <body>
-<header class="top"><div class="wrap"><div class="brand"><img src="assets/diwan-logo.png" alt="دیوان سخن لوگو"><div><h1>دیوانِ سخن</h1><p>احمد شاہد کے قلم سے</p></div></div><div class="hero"><h2>لفظوں میں احساس، آواز میں دل کی بات</h2><p>اردو شاعری • منتخب کلام • آواز میں سماعت</p></div></div></header>
-<div class="wrap"><section class="search-area"><input id="search" class="search" type="search" placeholder="شاعری، عنوان یا لفظ تلاش کریں…" aria-label="شاعری تلاش کریں"><div id="chips" class="chips"><button class="chip active" data-cat="سب">تمام شاعری</button><button class="chip" data-cat="احساس">احساس</button><button class="chip" data-cat="محبت">محبت</button><button class="chip" data-cat="یادیں">یادیں</button><button class="chip" data-cat="زندگی">زندگی</button><button class="chip" data-cat="دعا">دعا</button></div></section>
-<main><div class="section-head"><h2>تمام شاعری اور کلام</h2><span class="count" id="count"></span></div><div id="cards" class="cards"></div><div id="empty" class="empty">اس تلاش میں کوئی شاعری نہیں ملی۔</div>
-<details class="admin" id="admin"><summary>✦ اپنی شاعری شامل یا تبدیل کریں</summary><p>یہاں کی تبدیلی پہلے اسی موبائل میں محفوظ ہوگی۔ سب لوگوں کو دکھانے کے لیے آخر میں JSON فائل ڈاؤن لوڈ کرکے GitHub میں موجود poetry.json کی جگہ اپلوڈ کرنا ضروری ہے۔</p>
-<form id="poemForm"><input type="hidden" id="editId"><label>شاعری کا عنوان</label><input id="title" required placeholder="مثلاً: میری دعا"><label>زمرہ</label><select id="category"><option>احساس</option><option>محبت</option><option>یادیں</option><option>زندگی</option><option>دعا</option><option>دیگر</option></select><label>شاعری</label><textarea id="poem" required placeholder="اپنی مکمل شاعری یہاں لکھیں"></textarea><label>آڈیو فائل کا نام (اگر موجود ہو)</label><input id="audio" placeholder="مثلاً: meri-dua.m4a"><button class="btn" type="submit">محفوظ کریں</button><button class="btn gold" type="button" id="export">سب کے لیے اپڈیٹ فائل بنائیں</button><button class="small" type="button" id="reset">فارم صاف کریں</button></form><p class="note">اشاعت کا طریقہ: ڈاؤن لوڈ ہونے والی poetry.json فائل GitHub Repository کے مرکزی فولڈر میں اپلوڈ کریں اور پرانی فائل کو Replace کرکے Commit changes دبائیں۔ پھر تمام وزیٹرز کو نئی شاعری نظر آئے گی۔ آڈیو فائل بھی اسی Repository کے مرکزی فولڈر میں اپلوڈ کریں، کیونکہ اس ویب سائٹ کے موجودہ آڈیو لنکس وہیں دیکھتے ہیں۔</p></details>
-</main></div><footer class="foot">دیوانِ سخن — احمد شاہد<br>تمام حقوق محفوظ ہیں</footer>
+
+<!-- SVG symbols: Logo 1 (کتاب بند) and Logo 2 (کتاب کھلنے کے بعد) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="logoClosed" viewBox="0 0 200 200">
+      <circle cx="100" cy="100" r="88" fill="none" stroke="#c9a45c" stroke-width="3"/>
+      <circle cx="100" cy="100" r="78" fill="none" stroke="#c9a45c" stroke-width="1" stroke-dasharray="2 5"/>
+      <path d="M100 22l7 14h-14zM100 178l7-14h-14zM22 100l14 7v-14zM178 100l-14 7v-14z" fill="#c9a45c"/>
+      <text x="100" y="118" text-anchor="middle" font-size="76" fill="#e6c985" font-family="Noto Nastaliq Urdu,serif">دیوان</text>
+      <path d="M52 134q48 18 96 0" fill="none" stroke="#c9a45c" stroke-width="2"/>
+      <text x="100" y="164" text-anchor="middle" font-size="26" fill="#c9a45c" font-family="Noto Nastaliq Urdu,serif">سخن</text>
+    </symbol>
+    <symbol id="logoOpen" viewBox="0 0 120 120">
+      <rect width="120" height="120" rx="28" fill="#0f2a4f" stroke="#c9a45c" stroke-width="2.5"/>
+      <path d="M60 86C48 78 30 76 18 80V44c12-4 30-2 42 6 12-8 30-10 42-6v36c-12-4-30-2-42 6z" fill="#f4ead4"/>
+      <path d="M60 50v36" stroke="#8a2f3d" stroke-width="2"/>
+      <path d="M60 14c5 8 9 14 9 21 0 6-4 10-9 10s-9-4-9-10c0-7 4-13 9-21z" fill="#c9a45c"/>
+      <circle cx="60" cy="33" r="2.6" fill="#0f2a4f"/><path d="M60 36v9" stroke="#0f2a4f" stroke-width="1.6"/>
+      <path d="M30 98h60" stroke="#c9a45c" stroke-width="2" stroke-linecap="round"/><circle cx="60" cy="98" r="3" fill="#c9a45c"/>
+    </symbol>
+    <symbol id="orn" viewBox="0 0 180 14"><path d="M0 7h72M108 7h72" stroke="#c9a45c" stroke-width="1.2"/><path d="M90 1l6 6-6 6-6-6z" fill="#c9a45c"/><circle cx="76" cy="7" r="2" fill="#c9a45c"/><circle cx="104" cy="7" r="2" fill="#c9a45c"/></symbol>
+  </defs>
+</svg>
+
+<!-- Intro with book -->
+<section id="intro" aria-label="تعارف">
+  <div class="hint"><h1 class="nq">دیوانِ سخن</h1><div>احمد شاہد کا کلام</div></div>
+  <div class="scene">
+    <div class="book" id="book">
+      <div class="pages nq"><b>لفظوں میں احساس<br>آواز میں دل کی بات</b></div>
+      <div class="cover"><svg><use href="#logoClosed"/></svg></div>
+    </div>
+  </div>
+  <button class="btn" id="openBtn">کتاب کھولیں</button>
+</section>
+
+<header class="top">
+  <svg aria-hidden="true"><use href="#logoOpen"/></svg>
+  <strong>دیوانِ سخن</strong>
+  <button class="btn ghost sm" id="shareSite">شیئر</button>
+</header>
+
+<section class="hero">
+  <svg aria-hidden="true"><use href="#logoOpen"/></svg>
+  <h2>دیوانِ سخن</h2>
+  <p>لفظوں میں احساس، آواز میں دل کی بات</p>
+  <svg class="orn" aria-hidden="true"><use href="#orn"/></svg>
+</section>
+
+<div class="tools">
+  <label class="search"><span aria-hidden="true">🔍</span><input id="q" type="search" placeholder="شاعری، شعر یا لفظ تلاش کریں…" aria-label="تلاش"></label>
+  <div class="chips" id="chips" role="tablist"></div>
+  <div class="count" id="count"></div>
+</div>
+
+<main><div class="grid" id="grid"></div><div class="empty hidden" id="empty">کوئی شاعری نہیں ملی۔ تلاش کا لفظ بدل کر دیکھیں۔</div></main>
+
+<footer>
+  <svg aria-hidden="true"><use href="#logoOpen"/></svg>
+  دیوانِ سخن — احمد شاہد<br><small>تمام حقوق محفوظ ہیں</small><br>
+  <button id="adminLink">ایڈمن</button>
+</footer>
+
+<!-- Reader -->
+<dialog id="reader"><div class="sheet">
+  <button class="x" data-close aria-label="بند کریں">×</button>
+  <h3 id="rTitle"></h3><div class="count" id="rMeta" style="text-align:center"></div>
+  <div class="verses" id="rText"></div>
+  <audio id="rAudio" controls preload="none" class="hidden"></audio>
+  <div class="row"><button class="btn ghost sm" id="rCopy">کاپی</button><button class="btn ghost sm" id="rShare">شیئر</button></div>
+</div></dialog>
+
+<!-- Login -->
+<dialog id="login"><div class="sheet" style="width:min(90vw,380px)">
+  <button class="x" data-close aria-label="بند کریں">×</button>
+  <h3>ایڈمن لاگ اِن</h3>
+  <label for="pw">پاس ورڈ</label><input id="pw" type="password" autocomplete="current-password">
+  <div class="row"><button class="btn sm" id="loginBtn">داخل ہوں</button></div>
+</div></dialog>
+
+<!-- Admin -->
+<dialog id="admin"><div class="sheet">
+  <button class="x" data-close aria-label="بند کریں">×</button>
+  <h3>ایڈمن پینل</h3>
+  <label for="aTitle">عنوان</label><input id="aTitle">
+  <label for="aCat">زمرہ</label>
+  <select id="aCat"><option>احساس</option><option>محبت</option><option>یادیں</option><option>زندگی</option><option>دعا</option><option>دیگر</option></select>
+  <label for="aText">شاعری</label><textarea id="aText"></textarea>
+  <label for="aAudio">آڈیو فائل کا نام یا لنک (اختیاری)</label><input id="aAudio" dir="ltr" placeholder="poem1.mp3">
+  <div class="row"><button class="btn sm" id="aSave">محفوظ کریں</button><button class="btn ghost sm" id="aClear">فارم صاف کریں</button></div>
+  <div class="alist" id="aList"></div>
+  <div class="row">
+    <button class="btn sm" id="aExport">poetry.json ڈاؤن لوڈ کریں</button>
+    <button class="btn ghost sm" id="aImport">فائل درآمد کریں</button>
+    <button class="btn ghost sm" id="aPw">پاس ورڈ بدلیں</button>
+  </div>
+  <input type="file" id="aFile" accept=".json,application/json" class="hidden">
+  <div class="note">یہاں کی تبدیلیاں پہلے اسی موبائل میں محفوظ ہوتی ہیں۔ سب کو دکھانے کے لیے «poetry.json ڈاؤن لوڈ کریں» دبائیں، پھر GitHub میں پرانی فائل کو Replace کر کے Commit کریں۔ آڈیو فائلیں بھی اسی فولڈر میں اپلوڈ کریں۔</div>
+</div></dialog>
+<div id="toast" role="status"></div>
+
 <script>
-const base=[];let poems=[];let category='سب';const $=id=>document.getElementById(id);
-async function init(){try{const r=await fetch('poetry.json');if(!r.ok)throw Error();base.push(...await r.json())}catch(e){base.push({id:'p1',title:'ابھی سے',category:'احساس',poem:'اپنی شاعری شامل کریں۔',audio:'abhi-se.m4a'},{id:'p2',title:'بتانا مت',category:'محبت',poem:'اپنی شاعری شامل کریں۔',audio:'batana-mat.m4a'},{id:'p3',title:'اک مدت',category:'یادیں',poem:'اپنی شاعری شامل کریں۔',audio:'ik-muddat.m4a'},{id:'p4',title:'کبھی خوشی سے',category:'زندگی',poem:'اپنی شاعری شامل کریں۔',audio:'kabhi-khushi-se.m4a'},{id:'p5',title:'انگلیاں',category:'احساس',poem:'اپنی شاعری شامل کریں۔',audio:'ungliyan.m4a'})}poems=[...base];render()}
-function render(){const q=$('search').value.trim().toLowerCase();const list=poems.filter(p=>(category==='سب'||p.category===category)&&[p.title,p.poem,p.category].join(' ').toLowerCase().includes(q));$('cards').innerHTML=list.map(p=>`<article class="card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><h3>${esc(p.title)}</h3><span class="tag">${esc(p.category||'دیگر')}</span></div><div class="poem">${esc(p.poem||'')}</div>${p.audio?`<audio class="audio" controls preload="none" src="${esc(p.audio)}"></audio><div class="actions"><a class="small" href="${esc(p.audio)}" download>آڈیو ڈاؤن لوڈ</a><button class="small" onclick="editPoem('${p.id}')">تبدیل کریں</button><button class="small" onclick="deletePoem('${p.id}')">حذف کریں</button></div>`:`<div class="actions"><button class="small" onclick="editPoem('${p.id}')">تبدیل کریں</button><button class="small" onclick="deletePoem('${p.id}')">حذف کریں</button></div>`}</article>`).join('');$('count').textContent=`${list.length} کلام`;$('empty').style.display=list.length?'none':'block'}
-function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-$('search').addEventListener('input',render);document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));b.classList.add('active');category=b.dataset.cat;render()}));
-$('poemForm').addEventListener('submit',e=>{e.preventDefault();const id=$('editId').value||'p'+Date.now();const item={id,title:$('title').value.trim(),category:$('category').value,poem:$('poem').value.trim(),audio:$('audio').value.trim()};const i=poems.findIndex(p=>p.id===id);if(i>=0)poems[i]=item;else poems.unshift(item);render();$('poemForm').reset();$('editId').value='';alert('شاعری اس موبائل میں محفوظ ہوگئی۔ سب کے لیے JSON اپڈیٹ فائل بنائیں۔')});
-window.editPoem=id=>{const p=poems.find(x=>x.id===id);if(!p)return;$('editId').value=p.id;$('title').value=p.title;$('category').value=p.category;$('poem').value=p.poem;$('audio').value=p.audio||'';$('admin').open;window.scrollTo({top:$('admin').offsetTop,behavior:'smooth'})};window.deletePoem=id=>{if(confirm('کیا یہ شاعری حذف کرنی ہے؟')){poems=poems.filter(p=>p.id!==id);render()}};
-$('reset').onclick=()=>$('poemForm').reset();$('export').onclick=()=>{const blob=new Blob([JSON.stringify(poems,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='poetry.json';a.click();URL.revokeObjectURL(a.href)};init();
-</script></body></html>
+const CATS=['تمام','احساس','محبت','یادیں','زندگی','دعا','دیگر'];
+const $=s=>document.querySelector(s);
+const LS={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let poems=[],cat='تمام',editId=null,current=null,isAdmin=false;
+const norm=s=>(s||'').replace(/[\u064B-\u065F\u0670]/g,'').replace(/ي/g,'ی').replace(/ك/g,'ک').replace(/ہ|ۃ/g,'ہ').toLowerCase();
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),2200)}
+
+/* Intro */
+$('#openBtn').onclick=()=>{$('#book').classList.add('open');$('#openBtn').disabled=true;setTimeout(()=>$('#intro').classList.add('gone'),1700)};
+if(sessionStorage.getItem('ds_seen')){$('#intro').classList.add('hidden')}else{try{sessionStorage.setItem('ds_seen','1')}catch(e){}}
+
+/* Data */
+async function load(){
+  let remote=[];
+  try{const r=await fetch('poetry.json?'+Date.now());if(r.ok){const j=await r.json();remote=Array.isArray(j)?j:(j.poems||j.poetry||[])}}catch(e){}
+  const local=LS.get('ds_poems',null);
+  poems=(local&&local.length?local:remote).map((p,i)=>({id:p.id||('p'+i+'_'+Date.now()),title:p.title||p.عنوان||'بے عنوان',category:p.category||p.زمرہ||'دیگر',text:p.text||p.poem||p.content||p.شاعری||'',audio:p.audio||p.audioFile||'',date:p.date||''}));
+  render();
+}
+const save=()=>LS.set('ds_poems',poems);
+
+/* Render */
+function chips(){$('#chips').innerHTML=CATS.map(c=>`<button class="chip${c===cat?' on':''}" data-c="${c}">${c}</button>`).join('')}
+$('#chips').onclick=e=>{const c=e.target.dataset.c;if(c){cat=c;render()}};
+$('#q').oninput=render;
+function render(){
+  chips();
+  const q=norm($('#q').value.trim());
+  const list=poems.filter(p=>(cat==='تمام'||p.category===cat)&&(!q||norm(p.title+' '+p.text+' '+p.category).includes(q)));
+  $('#count').textContent=list.length+' کلام';
+  $('#empty').classList.toggle('hidden',list.length>0);
+  $('#grid').innerHTML=list.map(p=>`<button class="card" data-id="${p.id}"><h3>${esc(p.title)}</h3><div class="pv">${esc(p.text)}</div><div class="meta"><span>${esc(p.category)}</span><span>${p.audio?'🎧 آڈیو':''}</span></div></button>`).join('');
+  if(isAdmin)adminList();
+}
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+$('#grid').onclick=e=>{const c=e.target.closest('.card');if(c)openPoem(c.dataset.id)};
+
+/* Reader */
+function openPoem(id){
+  const p=poems.find(x=>x.id===id);if(!p)return;current=p;
+  $('#rTitle').textContent=p.title;$('#rMeta').textContent=p.category;$('#rText').textContent=p.text;
+  const a=$('#rAudio');if(p.audio){a.src=p.audio;a.classList.remove('hidden')}else{a.removeAttribute('src');a.classList.add('hidden')}
+  $('#reader').showModal();
+}
+$('#reader').addEventListener('close',()=>$('#rAudio').pause());
+const shareText=p=>p.title+'\n\n'+p.text+'\n\n— احمد شاہد، دیوانِ سخن';
+async function share(t,u){try{if(navigator.share){await navigator.share({title:'دیوانِ سخن',text:t,url:u||location.href});return}await navigator.clipboard.writeText(t);toast('کاپی ہو گیا')}catch(e){}}
+$('#rShare').onclick=()=>current&&share(shareText(current));
+$('#rCopy').onclick=async()=>{try{await navigator.clipboard.writeText(shareText(current));toast('کاپی ہو گیا')}catch(e){toast('کاپی نہیں ہو سکا')}};
+$('#shareSite').onclick=()=>share('دیوانِ سخن — احمد شاہد کا کلام',location.href);
+document.addEventListener('click',e=>{if(e.target.matches('[data-close]'))e.target.closest('dialog').close();if(e.target.tagName==='DIALOG')e.target.close()});
+
+/* Admin */
+async function sha(s){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+$('#adminLink').onclick=()=>{isAdmin?openAdmin():($('#pw').value='',$('#login').showModal())};
+$('#loginBtn').onclick=async()=>{
+  const stored=LS.get('ds_pwh',null)||await sha('admin123');
+  if(await sha($('#pw').value)===stored){isAdmin=true;$('#login').close();openAdmin()}else toast('پاس ورڈ غلط ہے');
+};
+$('#pw').onkeydown=e=>{if(e.key==='Enter')$('#loginBtn').click()};
+function openAdmin(){adminList();$('#admin').showModal()}
+function adminList(){$('#aList').innerHTML=poems.map(p=>`<div class="arow"><span>${esc(p.title)}</span><button class="btn ghost sm" data-e="${p.id}">ترمیم</button><button class="btn danger sm" data-d="${p.id}">حذف</button></div>`).join('')||'<div class="empty">ابھی کوئی کلام نہیں۔</div>'}
+function clearForm(){editId=null;['#aTitle','#aText','#aAudio'].forEach(s=>$(s).value='');$('#aCat').value='احساس'}
+$('#aClear').onclick=clearForm;
+$('#aSave').onclick=()=>{
+  const t=$('#aTitle').value.trim(),x=$('#aText').value.trim();
+  if(!t||!x){toast('عنوان اور شاعری لکھیں');return}
+  const o={id:editId||('p'+Date.now()),title:t,category:$('#aCat').value,text:x,audio:$('#aAudio').value.trim(),date:new Date().toISOString().slice(0,10)};
+  const i=poems.findIndex(p=>p.id===editId);
+  if(i>=0)poems[i]=o;else poems.unshift(o);
+  save();clearForm();render();toast('محفوظ ہو گیا')
+};
+$('#aList').onclick=e=>{
+  const ed=e.target.dataset.e,del=e.target.dataset.d;
+  if(ed){const p=poems.find(x=>x.id===ed);editId=ed;$('#aTitle').value=p.title;$('#aCat').value=p.category;$('#aText').value=p.text;$('#aAudio').value=p.audio;$('#aTitle').scrollIntoView({behavior:'smooth'})}
+  if(del&&confirm('کیا یہ کلام حذف کریں؟')){poems=poems.filter(p=>p.id!==del);save();render();toast('حذف ہو گیا')}
+};
+$('#aExport').onclick=()=>{
+  const blob=new Blob([JSON.stringify(poems,null,2)],{type:'application/json'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='poetry.json';a.click();toast('poetry.json تیار ہے');
+};
+$('#aImport').onclick=()=>$('#aFile').click();
+$('#aFile').onchange=async e=>{
+  try{const j=JSON.parse(await e.target.files[0].text());const a=Array.isArray(j)?j:(j.poems||[]);
+    poems=a.map((p,i)=>({id:p.id||('p'+i+'_'+Date.now()),title:p.title||'بے عنوان',category:p.category||'دیگر',text:p.text||'',audio:p.audio||'',date:p.date||''}));
+    save();render();toast('درآمد ہو گیا')}catch(err){toast('فائل درست نہیں')}
+};
+$('#aPw').onclick=async()=>{const n=prompt('نیا پاس ورڈ (کم از کم 6 حروف)');if(n&&n.length>=6){LS.set('ds_pwh',await sha(n));toast('پاس ورڈ بدل گیا')}else if(n)toast('پاس ورڈ چھوٹا ہے')};
+
+load();
+</script>
+</body>
+</html>
